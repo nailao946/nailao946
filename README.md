@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-#### I'm nailao946 — I build local-first tools for desktop, mobile and the browser.
-#### 我是 nailao946 —— 专注本地优先的桌面端、移动端与浏览器工具。
+#### I build local-first tools for desktop, mobile and the browser.
+#### 专注本地优先的桌面端、移动端与浏览器工具。
 
 - 🧰 &nbsp; **Zero-friction software** — open or double-click and it works, no accounts, no telemetry, your data stays on your own device
   <br>**零门槛使用** —— 打开或双击就能用，不需要账号、没有遥测，数据只存在你自己的设备上
